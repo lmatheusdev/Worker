@@ -17,7 +17,7 @@ export const AppRouter = () => {
       </Route>
       <Route path='/' element={
         <ProtectedRoute>
-          <App/>
+          <App />
         </ProtectedRoute>
       } />
     </Routes>
