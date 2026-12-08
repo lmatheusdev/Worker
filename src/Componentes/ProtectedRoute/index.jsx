@@ -1,29 +1,19 @@
-import { useAuth } from "@/hooks/useAuth";
-import { useEffect } from "react";
-import { useNavigate } from "react-router";
-import Spinner from "../Spinner";
+import { useAuth } from '@/hooks/useAuth';
+import { Navigate } from 'react-router-dom';
 
+export const ProtectedRoute = ({ children, setorPermitido }) => {
+  const { user } = useAuth();
 
-export const ProtectedRoute = ({children}) => {
+  // Verifica se o usuário está autenticado
+  if (!user) {
+    return <Navigate to="/auth/login" replace />;
+  }
 
-    const { isAuthenticated, isLoading } = useAuth()
-    const navigate = useNavigate();
+  // Verifica se o usuário pertence ao setor permitido
+  if (setorPermitido && user.setor !== setorPermitido) {
+    return <Navigate to={`/${user.setor}`} replace />;
+  }
 
-    useEffect(() => {
+  return children;
 
-        if (!isLoading && !isAuthenticated) {
-            navigate('/auth/login')
-        }
-
-    }, [isAuthenticated, isLoading, navigate])
-
-    if (isLoading) {
-        return <Spinner/>
-    }
-
-    if (!isAuthenticated) {
-        return null
-    }
-
-    return children
-}
+};

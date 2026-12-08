@@ -109,7 +109,20 @@ export default function Chat({ aoFechar, aoAbrir, open }) {
                       "bg-primary-blue max-w-fit ml-auto rounded-md p-2" : 
                       "bg-primary-green max-w-fit mr-auto rounded-md p-2"}
                   >
-                    <ReactMarkdown>{msg.text}</ReactMarkdown>
+                    <ReactMarkdown
+                      components={{
+                        a: ({...props }) => (
+                          <a
+                            {...props}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-blue-500 underline"
+                          />
+                        ),
+                      }}
+                    >
+                      {msg.text}
+                    </ReactMarkdown>
                   </motion.div>
                 ))}
                 <div ref={messagesEndRef} />
