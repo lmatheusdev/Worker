@@ -22,6 +22,8 @@ export default function AddIconModal({
     setLink("");
   }
 
+  const inputStyle = "bg-neutral-white placeholder-neutral-gray border-secondary-green rounded-lg p-3 outline-none hover:opacity-80 focus:ring-2 focus:ring-tertiary-green";
+
   return (
     <Modal
       open={open}
@@ -30,18 +32,18 @@ export default function AddIconModal({
     >
       <form
         onSubmit={handleSubmit}
-        className="bg-neutral-white rounded-xl p-6 w-full max-w-md shadow-xl"
+        className="bg-primary-green rounded-xl p-6 w-full max-w-md shadow-xl"
       >
-        <h2 className="text-xl font-bold mb-2">
-          Adicionar novo atalho
+        <h2 className="text-neutral-white text-2xl font-bold mb-2">
+          Adicine um novo ícone!
         </h2>
 
-        <p className="text-sm text-gray-500 mb-5">
+        <p className="text-sm text-neutral-white mb-5">
           Adicione uma ferramenta ao card {card}.
         </p>
 
         <div className="flex flex-col gap-2 mb-4">
-          <label htmlFor="nome" className="font-medium">
+          <label htmlFor="nome" className="text-neutral-white font-medium">
             Nome:
           </label>
 
@@ -53,12 +55,12 @@ export default function AddIconModal({
             placeholder="Ex: Google Drive"
             required
             maxLength={40}
-            className="border rounded-lg p-3 outline-none focus:ring-2 focus:ring-blue-500"
+            className={inputStyle}
           />
         </div>
 
         <div className="flex flex-col gap-2 mb-6">
-          <label htmlFor="link" className="font-medium">
+          <label htmlFor="link" className="text-neutral-white font-medium">
             Link:
           </label>
 
@@ -69,7 +71,7 @@ export default function AddIconModal({
             onChange={(e) => setLink(e.target.value)}
             placeholder="https://www.exemplo.com"
             required
-            className="border rounded-lg p-3 outline-none focus:ring-2 focus:ring-blue-500"
+            className={inputStyle}
           />
         </div>
 
@@ -77,14 +79,14 @@ export default function AddIconModal({
           <button
             type="button"
             onClick={aoFechar}
-            className="px-4 py-2 rounded-lg bg-gray-200 hover:bg-gray-300"
+            className="text-red-500 px-4 py-2 rounded-lg bg-neutral-white hover:bg-red-500 hover:text-neutral-white transition-colors duration-200"
           >
             Cancelar
           </button>
 
           <button
             type="submit"
-            className="px-4 py-2 rounded-lg bg-blue-600 text-neutral-white hover:bg-blue-700"
+            className="px-4 py-2 rounded-lg bg-neutral-white text-primary-green  hover:bg-secondary-green hover:text-neutral-white transition-colors duration-200"
           >
             Salvar
           </button>

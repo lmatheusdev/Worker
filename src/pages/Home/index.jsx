@@ -13,11 +13,11 @@ import { useState } from "react"
 export default function Home() {
 
   const [modalChat, setModalChat] = useState(false);
-  //const [modalNotes, setModalNotes] = useState(false);
+  // const [modalNotes, setModalNotes] = useState(false);
   const [modalAdd, setModalAdd] = useState(false);
   const [cardSelecionado, setCardSelecionado] = useState(null);
 
-  const setor = "gestao" // user.setor.trim().toLowerCase()
+  const setor = "financeiro" // user.setor.trim().toLowerCase()
 
   const [icons, setIcons] = useState(() => iconList());
   const filteredIcons = icons.filter((icon) =>
