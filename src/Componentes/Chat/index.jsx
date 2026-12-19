@@ -1,4 +1,4 @@
-import { getSessionId } from "@/Utils/session";
+import { getSessionId } from "@/utils/session";
 import { AnimatePresence, motion } from "framer-motion";
 import { useCallback, useEffect, useRef, useState } from "react";
 import ReactMarkdown from "react-markdown";
