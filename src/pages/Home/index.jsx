@@ -8,6 +8,7 @@ import iconList from "@/Componentes/IconList"
 import Main from "@/Componentes/Main"
 import Navbar from "@/Componentes/Navbar"
 import Slider from "@/Componentes/Slider"
+import { useAuth } from "@/Context/useAuth"
 import { useState } from "react"
 
 export default function Home() {
@@ -16,8 +17,9 @@ export default function Home() {
   // const [modalNotes, setModalNotes] = useState(false);
   const [modalAdd, setModalAdd] = useState(false);
   const [cardSelecionado, setCardSelecionado] = useState(null);
+  const { user } = useAuth();
 
-  const setor = "financeiro" // user.setor.trim().toLowerCase()
+  const setor = user.setor.trim().toLowerCase()
 
   const [icons, setIcons] = useState(() => iconList());
   const filteredIcons = icons.filter((icon) =>

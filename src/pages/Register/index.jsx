@@ -3,7 +3,7 @@ import ButtonAuth from '@/Componentes/ButtonAuth';
 import Fieldset from '@/Componentes/Fieldset';
 import FooterAuth from '@/Componentes/FooterAuth';
 import Typography from '@/Componentes/Typography';
-import { useAuth } from '@/hooks/useAuth';
+import { useAuth } from '@/Context/useAuth';
 import { useNavigate } from 'react-router-dom';
 import registerBanner from '/imagens/register.png';
 
