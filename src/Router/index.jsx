@@ -4,9 +4,9 @@ import App from "../App.jsx";
 
 import { AuthProvider } from "../Context/AuthContext.jsx";
 
-import Login from "../Pages/Login/index.jsx";
-import Logout from "../Pages/Logout/index.jsx";
-import Register from "../Pages/Register/index.jsx";
+import Login from "../pages/Login/index.jsx";
+import Logout from "../pages/Logout/index.jsx";
+import Register from "../pages/Register/index.jsx";
 
 import { ProtectedRoute } from "../Routes/ProtectedRoute/index.jsx";
 
