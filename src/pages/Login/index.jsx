@@ -4,7 +4,6 @@ import { useNavigate } from "react-router-dom";
 import AuthContainer from "@/Componentes/AuthContainer";
 import ButtonAuth from "@/Componentes/ButtonAuth";
 import Fieldset from "@/Componentes/Fieldset";
-import FooterAuth from "@/Componentes/FooterAuth";
 import Typography from "@/Componentes/Typography";
 import { useAuth } from "@/Context/useAuth";
 
@@ -68,22 +67,22 @@ export default function Login() {
           marginBottom="mb-6"
         />
 
+        <ButtonAuth type="submit" disabled={enviando}>
+          {enviando ? "Entrando..." : "Login"}
+        </ButtonAuth>
+
         {error && (
           <p className="mb-4 text-red-500" role="alert">
             {error}
           </p>
         )}
-
-        <ButtonAuth type="submit" disabled={enviando}>
-          {enviando ? "Entrando..." : "Login"}
-        </ButtonAuth>
       </form>
 
-      <FooterAuth
+      {/* <FooterAuth
         text="Ainda não possui uma conta?"
         linkText="Crie seu cadastro!"
         linkHref="/auth/register"
-      />
+      /> */}
     </AuthContainer>
   );
 }

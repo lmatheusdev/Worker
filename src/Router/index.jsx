@@ -6,7 +6,7 @@ import { AuthProvider } from "../Context/AuthContext.jsx";
 
 import Login from "../pages/Login/index.jsx";
 import Logout from "../pages/Logout/index.jsx";
-import Register from "../pages/Register/index.jsx";
+// import Register from "../pages/Register/index.jsx";
 
 import { ProtectedRoute } from "../Routes/ProtectedRoute/index.jsx";
 
@@ -17,7 +17,7 @@ export const AppRouter = () => {
         <Routes>
           <Route path="/auth">
             <Route path="login" element={<Login />} />
-            <Route path="register" element={<Register />} />
+            {/* <Route path="register" element={<Register />} /> */}
             <Route path="logout" element={<Logout />} />
           </Route>
 

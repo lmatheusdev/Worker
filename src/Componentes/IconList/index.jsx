@@ -12,10 +12,25 @@ export default function IconList() {
       setor: ["gestao", "callcenter", "agendamento"],  
       link: "https://rdfnet.com.br/callcenter/"}, 
     { 
-      name: "chatmix", 
+      name: "opa", 
       card: "Home", 
       setor: ["gestao", "callcenter", "agendamento", "financeiro"],  
-      link: "https://srv2.chatmix.com.br"}, 
+      link: "https://rdfnet.opasuite.com.br/dashboards/attendant"},
+      { 
+      name: "telegram", 
+      card: "Home", 
+      setor: ["gestao", "callcenter", "agendamento", "financeiro", "rh"],  
+      link: "https://web.telegram.org"},
+    { 
+      name: "wpp", 
+      card: "Home", 
+      setor: ["gestao", "callcenter", "agendamento", "financeiro", "rh"],  
+      link: "https://web.whatsapp.com/"},
+    { 
+      name: "gmail", 
+      card: "Home", 
+      setor: ["gestao", "callcenter", "agendamento", "financeiro", "rh"],  
+      link: "https://mail.google.com/mail/u/0/#inbox"},
     { 
       name: "sat", 
       card:"Análise", 
@@ -34,50 +49,60 @@ export default function IconList() {
     { 
       name: "spotify", 
       card:"Utilitários",
-      setor: ["gestao","financeiro", "estoque", "callcenter", "infraestrutura", "wireless", "agendamento"], 
+      setor: ["gestao","financeiro", "estoque", "callcenter", "infraestrutura", "wireless", "agendamento", "rh"], 
       link: "https://open.spotify.com/intl-pt"}, 
     { 
       name: "fiberschool", 
       card:"Academia", 
-      setor: ["gestao","financeiro", "estoque", "callcenter", "infraestrutura", "wireless", "agendamento"],     
+      setor: ["gestao","financeiro", "estoque", "callcenter", "infraestrutura", "wireless", "agendamento", "rh"],     
       link: "https://academia.rdftelecom.com.br/area/vitrine"},
+      { 
+      name: "youtube", 
+      card:"Academia",
+      setor: ["gestao","financeiro", "estoque", "callcenter", "infraestrutura", "wireless", "agendamento", "rh"], 
+      link: "https://www.youtube.com/"},
     { 
       name: "trello", 
       card:"Utilitários",
-      setor: ["gestao", "estoque", "callcenter", "infraestrutura", "wireless", "agendamento"], 
+      setor: ["gestao", "estoque", "callcenter", "infraestrutura", "wireless", "agendamento", "financeiro", "rh"], 
       link: "https://trello.com/pt-BR"},
     { 
       name: "chatgpt", 
       card:"Utilitários",
-      setor: ["gestao","financeiro", "estoque", "callcenter", "infraestrutura", "wireless", "agendamento"], 
+      setor: ["gestao","financeiro", "estoque", "callcenter", "infraestrutura", "wireless", "agendamento", "rh"], 
       link: "https://chatgpt.com/"},
     { 
       name: "gemini", 
       card:"Utilitários",
-      setor: ["gestao","financeiro", "estoque", "callcenter", "infraestrutura", "wireless", "agendamento"], 
+      setor: ["gestao","financeiro", "estoque", "callcenter", "infraestrutura", "wireless", "agendamento", "rh"], 
       link: "https://gemini.google.com/?hl=pt-BR"},
     { 
-      name: "youtube", 
+      name: "claude", 
       card:"Utilitários",
-      setor: ["gestao","financeiro", "estoque", "callcenter", "infraestrutura", "wireless", "agendamento"], 
-      link: "https://www.youtube.com/"},
+      setor: ["gestao","financeiro", "estoque", "callcenter", "infraestrutura", "wireless", "agendamento", "rh"], 
+      link: "https://claude.ai/"},
+      { 
+      name: "grok", 
+      card:"Utilitários",
+      setor: ["gestao","financeiro", "estoque", "callcenter", "infraestrutura", "wireless", "agendamento", "rh"], 
+      link: "https://grok.com/"},
     { 
       name: "tutoriais", 
       card:"links", 
       setor: ["gestao","financeiro", "callcenter", "agendamento"],  
       link: "https://rdfnet.com.br/tutoriais/"},
     { 
-      name: "atualizacoes", 
+      name: "atualizar", 
       card:"links", 
       setor: ["gestao", "estoque", "callcenter", "infraestrutura", "wireless", "agendamento"], 
       link: "https://firmware.rdfnet.com.br/"},
+    // { 
+    //   name: "predio", 
+    //   card:"Ferramentas",
+    //   setor: ["gestao", "estoque"], 
+    //   link: "https://gevcjtm.com/"},
     { 
-      name: "predio", 
-      card:"Ferramentas",
-      setor: ["gestao", "estoque"], 
-      link: "https://gevcjtm.com/"},
-    { 
-      name: "almoço", 
+      name: "refeicao", 
       card:"Ferramentas",
       setor: ["gestao", "estoque"], 
       link: "https://meal-scribe-sync.lovable.app/"},
@@ -92,8 +117,8 @@ export default function IconList() {
       setor: ["gestao", "estoque"], 
       link: "https://paymsg-gen.lovable.app/auth"},
     { 
-      name: "routegenius", 
-      card:"ferramentas",
+      name: "rotas", 
+      card:"Ferramentas",
       setor: ["gestao", "agendamento", "callcenter", "estoque", "wireless"], 
       link: "https://direcionamentoroutegenius.rdfnet.com.br/"},
   

@@ -97,7 +97,7 @@ export default function Chat({ aoFechar, aoAbrir, open }) {
                   initial={{ opacity: 0, y: 10, scale: 0.95 }}
                   animate={{ opacity: 1, y: 0, scale: 1 }}
                   transition={{ duration: 0.3 }}>
-                      Olá, Sou seu assistente virtual, como posso ajudar?
+                      Olá, Sou seu assistente virtual. No momento estou inoperante, mas em breve estarei disponível para ajudá-lo com suas dúvidas e tarefas. Enquanto isso, você pode explorar os recursos disponíveis no sistema.
                 </motion.div>
                 {chatHistory.map((msg, index) => (
                   <motion.div
